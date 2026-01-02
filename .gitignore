@@ -1,0 +1,10 @@
+data/
+datasets/
+outputs/
+*.wav
+*.mp3
+*.pt
+*.ckpt
+*.h5
+__pycache__/
+.env
